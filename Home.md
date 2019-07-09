@@ -291,3 +291,16 @@ Here's an example of a successful run
 ### Failure
 Here's an example of a failed test
 ![Failed Test Case](https://github.com/drpaneas/dudenetes/blob/master/img/failed.png)
+
+
+# No need for wrappers
+
+If you want to run a `kubectl` command just run a `kubectl` command. So for example:
+
+```golang
+output, err := command.Run("kubectl get pods --all-namespaces")
+if err != nil {
+		return command.LogError(cmd, output)
+	}
+return nil
+```
