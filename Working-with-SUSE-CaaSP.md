@@ -21,18 +21,16 @@ In that case Dudenetes assumes you have an appropriate `kubeconfig` file to *tal
 
 # Install Dudenetes
 
+## Install and configure Go
+I assume you already have this, so don't bother if you do.
+
+
 ```
 sudo zypper install go
 ```
 
-And use it:
-```bash
-go get -v github.com/DATA-DOG/godog/cmd/godog
-go get -v github.com/joho/godotenv
-go get -v github.com/drpaneas/dudenetes
-```
-
 If you haven't setup Go ever in your life, you might want to do something like this in your `~/.bashrc`:
+
 ```bash
 export GOPATH="/root/go" # Make sure this is the one for you (see go env)
 export GOROOT="/usr/lib64/go/1.9" # Make sure this is one for your (see go env)
@@ -41,6 +39,16 @@ export PATH=$PATH:$GOPATH/bin
 ```
 
 And then run `source ~/.bashrc` to activate the changes.
+
+## Fetch the dudenetes
+
+If your Go stuff are properly configured, you should be able to just run these:
+
+```bash
+go get -v github.com/DATA-DOG/godog/cmd/godog
+go get -v github.com/joho/godotenv
+go get -v github.com/drpaneas/dudenetes
+```
 
 By now you should be able to run Dudenetes:
 
