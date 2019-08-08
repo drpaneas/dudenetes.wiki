@@ -16,7 +16,7 @@ In that case Dudenetes assumes you have an appropriate `kubeconfig` file to *tal
 
 * Know the IP Addresses of your nodes (if you want to talk to them specifically)
 * Have a working `kubeconfig`
-` Have `kubectl` and `helm` installed as you will probably use them a lot in your tests
+* Have `kubectl` and `helm` installed as you will probably use them a lot in your tests
 
 
 # Install Dudenetes
