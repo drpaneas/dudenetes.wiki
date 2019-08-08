@@ -368,5 +368,6 @@ dudenetes test -f boostraping.feature -s ~/go/src/github.com/SUSE/skuba/ci/infra
 ```
 
 This is going to look like that:
+See larger: https://raw.githubusercontent.com/drpaneas/dudenetes/master/img/dudenetes_new_feature.png
 ![](https://github.com/drpaneas/dudenetes/blob/master/img/dudenetes_new_feature.png)
 
