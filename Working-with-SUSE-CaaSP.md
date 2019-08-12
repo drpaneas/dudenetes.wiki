@@ -196,7 +196,7 @@ func youType(arg1 string) error {
 }
 
 func aFileMustBeCreated(arg1 string) error {
-	output, err := run.SplitCmdInPipes(arg1) // Use this if the command has pipes
+	output, err := run.CmdWithPipes(arg1) // Use this if the command has pipes
 	if err != nil {
 		return run.LogError(arg1, output, err)
 	}
