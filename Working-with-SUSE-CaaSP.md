@@ -32,10 +32,9 @@ sudo zypper install go
 If you haven't setup Go ever in your life, you might want to do something like this in your `~/.bashrc`:
 
 ```bash
-export GOPATH="/root/go" # Make sure this is the one for you (see go env)
-export GOROOT="/usr/lib64/go/1.9" # Make sure this is one for your (see go env)
-export PATH=$PATH:$GOROOT/bin
-export PATH=$PATH:$GOPATH/bin
+GOPATH=$(go env | grep GOPATH | awk -F '"' '{ print $2 }')
+GOROOT=$(go env | grep GOROOT | awk -F '"' '{ print $2 }')
+export PATH=$PATH:$GOPATH/bin:$GOROOT/bin
 ```
 
 And then run `source ~/.bashrc` to activate the changes.
